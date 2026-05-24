@@ -1,0 +1,598 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Poiret+One&display=swap');
+html {
+    scroll-behavior: smooth;
+}
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+.header{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(255, 255, 255);
+    
+}
+
+
+.logo{
+    
+    margin-left: 50px;
+}
+
+.logo img{
+    height: 90px;
+    display: block;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-right: 70px;
+}
+
+.menu a{
+    padding: 0px;
+    font-size: 20px;
+    color: rgb(163, 163, 62);
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    padding: 10px;
+}
+
+.menu li{
+    position: relative;
+}
+
+footer{
+    background-color: rgb(37, 53, 69);
+    padding: 40px 0px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer_bolumu a{
+    color: white;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.footer_bolumu a:hover{
+    color: rgb(45, 164, 212);
+}
+
+.sosyal_medya{
+    margin-top: 30px;
+}
+
+.sosyal_medya img{
+    width: 32px;
+    height: auto;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.sosyal_medya img:hover{
+    transform: scale(1.2);
+}
+
+.copyright {
+    color: rgb(255, 255, 255);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 25px;
+}
+
+
+
+.hero-section{
+    background-image: url('resimler/otel.jpg');
+    height: calc(100vh - 90px);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    justify-content: flex-start;
+    position: relative;
+}
+
+.hero-content{
+    margin-left: 90px;
+    max-width: 500px;
+    margin-bottom: 230px;
+}
+
+.hero-content h1{
+    font-family: "Libre Franklin", sans-serif;
+    font-size: 52px;
+    color: white; 
+}
+
+.hero-content p{
+    font-family: "DM Serif Text", sans-serif;
+    font-size: 30px;
+    color: white;
+}
+
+.content-section{
+    height: auto;
+    width: 30%;
+    background-color: white;
+    max-width: 1000px; 
+    margin: 0 auto; 
+    padding: 50px 20px;
+}
+
+.otel_karti{
+    display: flex;
+    align-items: center;
+    margin-bottom: 80px;
+    gap: 40px;
+}
+
+.otel_karti img{
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0.01);
+}
+
+.otel_bilgi{
+    
+    text-align: center;
+}
+
+.otel_bilgi h3{
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: rgb(51, 51, 51);
+}
+
+.otel_bilgi p{
+    color: rgb(102, 102, 102);
+    margin-bottom: 20px;
+}
+
+.otel_bilgi button{
+    background-color: rgb(45, 164, 212);
+    color: white;
+    border: node;
+    padding: 10px 20px;
+    border-color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.otel_bilgi button:hover{
+    background-color: rgb(26, 140, 184);
+}
+
+.hero-section2{
+    background-image: url('resimler/hizmetler.jpg');
+    height: calc(100vh - 90px);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    justify-content: flex-start;
+    position: relative;
+}
+
+.hero-content2{
+    margin-left: 90px;
+    max-width: 500px;
+    margin-bottom: 230px;
+}
+.hero-content2 h1{
+    font-family: "Libre Franklin", sans-serif;
+    font-size: 52px;
+    color: white;
+}
+
+.hero-section3{
+    background-image: url('resimler/galeri.jpg');
+    height: calc(100vh - 90px);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    justify-content: flex-start;
+    position: relative;
+}
+
+.hero-content3{
+    margin-left: 90px;
+    max-width: 500px;
+    margin-bottom: 230px;
+}
+.hero-content3 h1{
+    font-family: "Libre Franklin", sans-serif;
+    font-size: 52px;
+    color: white;
+}
+
+.hero-section4{
+    background-image: url('resimler/odalar.jpg');
+    height: calc(100vh - 90px);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    justify-content: flex-start;
+    position: relative;
+}
+
+.hero-content4{
+    margin-left: 90px;
+    max-width: 500px;
+    margin-bottom: 230px;
+}
+.hero-content4 h1{
+    font-family: "Libre Franklin", sans-serif;
+    font-size: 52px;
+    color: white;
+}
+
+.hero-section5{
+    background-image: url('resimler/iletisim.jpg');
+    height: calc(100vh - 90px);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    justify-content: flex-start;
+    position: relative;
+}
+
+.hero-content5{
+    margin-left: 90px;
+    max-width: 500px;
+    margin-bottom: 230px;
+}
+.hero-content5 h1{
+    font-family: "Libre Franklin", sans-serif;
+    font-size: 52px;
+    color: white;
+}
+
+.hizmetler_bolumu{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin: 50px auto;
+    padding: 0 20px;
+    max-width: 800px;
+}
+
+.hizmet_kutusu{
+    text-align: center;
+}
+
+.hizmet_kutusu img{
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(0,0,0.01);
+    margin-bottom: 15px;
+}
+
+.hizmet_kutusu h3{
+    font-size: 18px;
+    color: rgb(51, 51, 51);
+    font-weight: bold;
+    
+}
+
+.odalar_bolumu{
+    display:block;
+    margin-bottom: 50px auto;
+    margin-top: 50px;
+    
+}
+
+.oda_bilgi{
+    text-align: center;
+}
+
+.oda_bilgi img{
+    margin-top: 70px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 4px rgb(0, 0, 0.01);
+    width: 600px;
+    object-fit: cover;
+}
+
+.oda_bilgi h3{
+    font-size: 18px;
+    color: rgb(51, 51 ,51);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.iletisim_bolumu{
+    display: flex;
+    justify-content: center;
+    margin: 50px auto;
+    padding: 0 20px;
+    gap: 80px;
+}
+
+.form_kutusu{
+    flex: 1;
+}
+
+.form_kutusu h2{
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: black;
+}
+
+.form_kutusu input{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: rgb(250, 250, 250);
+}
+
+.form_kutusu textarea{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: rgb(250, 250, 250);
+}
+
+.form_kutusu button{
+    background-color: rgb(109, 165, 131);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+.form_kutusu button:hover{
+    background-color: rgb(85, 139, 107);
+}
+
+
+.yazi h4{
+    font-size: 12px;
+    color: rgb(0, 0, 0);
+    margin: 0;
+    font-weight: bold;
+}
+
+.yazi p{
+    font-size: 18px;
+    color: rgb(109, 165, 131);
+    margin: 5px 0 0 0;
+}
+
+.iconlar h4{
+    margin-bottom: 15px;
+}
+
+.iconlar img{
+    width: 32px;
+    height: 32px;
+    margin-right: 15px;
+}
+
+.bilgi_kutusu{
+    flex: 1;
+}
+
+.bilgi_kutusu h2{
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: black;
+}
+
+.satir{
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.satir img{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+
+.alt_menu{
+    position: relative;
+}
+
+
+.alt_menu_secenek{
+    display: none;
+    position: absolute;
+    background-color: rgb(16, 24, 32);
+    min-width: 160px;
+    z-index: 100;
+    top: 100%;
+    left: 0;
+}
+
+.alt_menu_secenek a{
+    color: white;
+    padding: 12px 16px;
+    display: block;
+    text-align: left;
+    font-size: 14px;
+}
+
+.alt_menu:hover .alt_menu_secenek{
+    display: block;
+}
+
+.buyuk_galeri{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-top: 80px
+}
+
+.galeri_bolumu{
+    margin-bottom: 80px;
+    scroll-margin-top: 100px
+}
+
+.galeri_bolumu h2{
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: rgb(51, 51, 51);
+    border-bottom: 2px solid rgb(45, 164, 212);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.resim_tablo{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.resim_tablo img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.resim_tablo img:hover{
+    transform: scale(1.05);
+}
+
+.modal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0, 0,0.9);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-icerik{
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 5px;
+}
+
+
+
+.rez-body {
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.rez-konteynir {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    font-family: "Libre Franklin", sans-serif; 
+}
+
+.rez-konteynir h2 {
+    color: rgb(37, 53, 69); 
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.rez-alan {
+    margin-bottom: 15px;
+}
+
+.rez-alan label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.rez-alan input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.rez-satir {
+    display: flex;
+    gap: 15px;
+}
+
+.rez-buton {
+    width: 100%;
+    background-color: rgb(45, 164, 212); 
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.rez-buton:hover {
+    background-color: rgb(26, 140, 184);
+    transform: translateY(-2px);
+}

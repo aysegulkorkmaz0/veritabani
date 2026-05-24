@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERENIA - Yönetim Paneli</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <div class="admin-konteynir">
+        <h2>SERENIA Otel Yönetim Paneli (Admin)</h2>
+        <p>Veritabanı canlı rezervasyon kontrolü, Hizmet Yönetimi ve CRUD işlemleri</p>
+        
+        <div id="bildirim" class="bildirim-kutusu" style="display: none;"></div>
+
+        <div class="tablo-kart">
+            <h3>Mevcut Rezervasyonlar</h3>
+            <div class="tablo-wrapper">
+                <table id="rezervasyonTablosu">
+                    <thead>
+                        <tr>
+                            <th>Rez ID</th>
+                            <th>Müşteri Ad Soyad</th>
+                            <th>Oda No</th>
+                            <th>Giriş Tarihi</th>
+                            <th>Çıkış Tarihi</th>
+                            <th>Kişi Sayısı</th>
+                            <th>Alınan Ekstra Hizmetler</th>
+                            <th>Toplam Tutar (Oda+Hizmet)</th>
+                            <th>İşlemler</th>
+                        </tr>
+                    </thead>
+                    <tbody id="rezervasyonTbody">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="sorgu-kart">
+            <h3>Özel SQL Sorgu Konsolu (Custom Query Runner)</h3>
+            <p>Hizmet eklemek veya veritabanı sorgusu koşturmak için burayı kullanın:</p>
+            <textarea id="ozelSorguInput" placeholder="Örn: INSERT INTO RESERVATIONSERVICE (Rez_ID, HizmetID, Adet) VALUES (1, 5, 2);"></textarea>
+            <button type="button" onclick="ozelSorguCalistir()" class="btn-sorgu">Sorguyu Çalıştır ⚡</button>
+
+            <div id="sorguSonucWrapper" class="tablo-wrapper" style="margin-top: 20px; display: none;">
+                <table id="ozelSorguTablosu">
+                    <thead id="ozelSorguThead"></thead>
+                    <tbody id="ozelSorguTbody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="duzenleModal" class="modal">
+        <div class="modal-icerik">
+            <span class="modal-kapat" onclick="modalKapat()">&times;</span>
+            <h3>Rezervasyon Düzenle (Rez ID: <span id="modalRezId"></span>)</h3>
+            <form id="duzenleFormu" onsubmit="return rezervasyonGuncelle(event)">
+                <input type="hidden" id="duzenleRezId">
+                
+                <div class="form-grup">
+                    <label>Giriş Tarihi</label>
+                    <input type="date" id="duzenleGiris" required>
+                </div>
+                <div class="form-grup">
+                    <label>Çıkış Tarihi</label>
+                    <input type="date" id="duzenleCikis" required>
+                </div>
+                <div class="form-grup">
+                    <label>Kişi Sayısı</label>
+                    <input type="number" id="duzenleKisi" min="1" max="10" required>
+                </div>
+
+                <div class="form-grup" style="margin-top: 20px; border-top: 1px solid #eee; padding-top: 15px;">
+                    <label style="color: #e67e22; font-weight: bold; display: block; margin-bottom: 10px;">Satın Alınan Ekstra Hizmetler ve Adetleri</label>
+                    <div style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
+                        
+                        <div class="hizmet-satir-yeni">
+                            <input type="checkbox" class="admin-hizmet-cb" value="2" data-isim="Oda Servisi" onchange="adetKutusunuYonet(this)">
+                            <span class="hizmet-yazi-yeni">Oda Servisi (+250 TL)</span>
+                            <input type="number" class="admin-hizmet-adet" data-hizmet-id="2" value="1" min="1" max="20" disabled>
+                        </div>
+
+                        <div class="hizmet-satir-yeni">
+                            <input type="checkbox" class="admin-hizmet-cb" value="4" data-isim="Fitness Salonu" onchange="adetKutusunuYonet(this)">
+                            <span class="hizmet-yazi-yeni">Fitness Salonu (+150 TL)</span>
+                            <input type="number" class="admin-hizmet-adet" data-hizmet-id="4" value="1" min="1" max="20" disabled>
+                        </div>
+
+                        <div class="hizmet-satir-yeni">
+                            <input type="checkbox" class="admin-hizmet-cb" value="5" data-isim="Sauna" onchange="adetKutusunuYonet(this)">
+                            <span class="hizmet-yazi-yeni">Sauna (+300 TL)</span>
+                            <input type="number" class="admin-hizmet-adet" data-hizmet-id="5" value="1" min="1" max="20" disabled>
+                        </div>
+
+                        <div class="hizmet-satir-yeni">
+                            <input type="checkbox" class="admin-hizmet-cb" value="6" data-isim="Restoran" onchange="adetKutusunuYonet(this)">
+                            <span class="hizmet-yazi-yeni">Restoran (+450 TL)</span>
+                            <input type="number" class="admin-hizmet-adet" data-hizmet-id="6" value="1" min="1" max="20" disabled>
+                        </div>
+
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-kaydet" style="margin-top: 15px;">Değişiklikleri ve Hizmetleri Kaydet</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
